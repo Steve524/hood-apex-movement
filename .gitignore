@@ -1,0 +1,20 @@
+# Local game and test data
+reference/
+test_output/
+*.pck
+*.log
+*.cfg
+
+# Local development settings
+.godot/
+.agents/
+.claude/
+.codex/
+.cursor/
+.mcp.json
+opencode.json
+.env
+.env.*
+__pycache__/
+Thumbs.db
+.DS_Store

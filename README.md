@@ -1,10 +1,12 @@
-# Apex Movement for HOOD
+﻿# Apex Movement for HOOD
 
 Bounce off a wall and steer your jump toward a landing spot. This community gameplay mod for [HOOD](https://store.steampowered.com/app/5165390/HOOD/) uses your existing movement and jump controls.
 
 ![Wall bounce followed by a held strafe on the left and a tap strafe on the right](docs/demo.gif)
 
-Recorded in HOOD on a temporary test platform at half speed. The left run holds right after the tap window closes. The right run taps right 0.2 seconds after the bounce.
+![First-person wall bounce and tap strafe in the HOOD city](docs/city.gif)
+
+The first clip shows the movement test platform. The second clip shows a first-person wall bounce and tap strafe at normal speed in the city.
 
 ## Try it
 

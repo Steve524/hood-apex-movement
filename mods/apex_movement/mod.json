@@ -3,7 +3,7 @@
   "name": "Apex Movement",
   "version": "1.0.0",
   "author": "Apex Movement contributors",
-  "description": "Jump again at a wall to rebound once per airtime. Hold a direction for air control or tap after launch for a sharper turn.",
+  "description": "Wall bounce, air strafe and tap strafe movement for HOOD. Includes first-person city and movement demos.",
   "entry": "main.gd",
   "kind": "gameplay",
   "mod_api": 1,
@@ -17,4 +17,4 @@
       "replace": "\tvar apex := get_tree().get_first_node_in_group(&\"apex_movement\")\n\tif apex != null and apex.controls_air(self, grounded, move_focus and not cue_locked and not pushing, delta):\n\t\tplanar = apex.steer(self, planar, direction, target_speed, jump_velocity, delta)\n\telif $1"
     }
   ]
-}
+}\n

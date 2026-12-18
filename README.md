@@ -18,6 +18,8 @@ Tested on HOOD 0.14.38 with mod API 1. This mod patches the player movement scri
 
 Inspired by [Incubator's Apex Legends wall jump guide](https://www.youtube.com/watch?v=6dLVK3P2sH4). This project is independent of the developers of both games.
 
+Also on the [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3858225802): subscribe there to install it automatically.
+
 ## Install
 
 1. Download **Code > Download ZIP** and extract the archive.
